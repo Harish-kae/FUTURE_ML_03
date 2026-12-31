@@ -1,0 +1,14 @@
+SYNTHETIC ILLUSTRATIVE RESUME — CANDIDATE B (WORKFLOW TESTING ONLY)
+
+Summary
+Data Analyst focused on business reporting, SQL querying, dashboard design, and cross-functional stakeholder communication.
+
+Technical Skills
+SQL, MySQL, Excel, Tableau, Power BI, Python, Pandas, Data Analysis, Data Visualization, Statistics, A/B Testing, Communication, Teamwork
+
+Experience
+- Created weekly KPI dashboards in Tableau and Power BI for operations leadership.
+- Analyzed customer onboarding funnels using SQL and Python (Pandas) and supported A/B testing experiments.
+
+Education
+B.A. in Economics

@@ -1,0 +1,14 @@
+SYNTHETIC ILLUSTRATIVE RESUME — CANDIDATE C (WORKFLOW TESTING ONLY)
+
+Summary
+Backend Software Developer experienced in building REST APIs, containerized services, and automated CI/CD workflows.
+
+Technical Skills
+Python, FastAPI, Django, PostgreSQL, SQL, Docker, Kubernetes, CI/CD, Linux, Git, Unit Testing, REST APIs
+
+Experience
+- Developed backend APIs in Python and FastAPI backed by PostgreSQL databases.
+- Containerized microservices using Docker and maintained automated CI/CD pipelines.
+
+Education
+B.S. in Computer Science

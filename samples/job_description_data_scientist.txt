@@ -1,0 +1,15 @@
+SYNTHETIC ILLUSTRATIVE EXAMPLE — FOR WORKFLOW TESTING ONLY
+
+Role: Junior Data Scientist
+
+We are seeking a Junior Data Scientist to build predictive models, analyze customer datasets, and communicate findings to product stakeholders.
+
+Key responsibilities:
+- Clean, explore, and analyze structured datasets using Python, SQL, and Pandas.
+- Train and evaluate supervised machine learning models with Scikit-Learn.
+- Perform statistical analysis, A/B testing, and feature engineering.
+- Build interactive dashboards and visualizations using Tableau or Streamlit.
+- Collaborate with engineering teams using Git and Docker to deploy prototypes.
+
+Required skills:
+Python, SQL, Pandas, Scikit-Learn, Machine Learning, Statistics, Data Visualization, Git, Docker, Communication

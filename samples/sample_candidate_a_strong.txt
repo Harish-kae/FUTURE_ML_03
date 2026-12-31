@@ -1,0 +1,14 @@
+SYNTHETIC ILLUSTRATIVE RESUME — CANDIDATE A (WORKFLOW TESTING ONLY)
+
+Summary
+Data Science graduate experienced in end-to-end machine learning workflows, predictive modeling, exploratory data analysis, and clear stakeholder communication.
+
+Technical Skills
+Python, SQL, PostgreSQL, Pandas, NumPy, Scikit-Learn, Machine Learning, Statistics, Feature Engineering, Model Evaluation, Data Visualization, Matplotlib, Seaborn, Streamlit, Git, Jupyter
+
+Projects
+- Customer Churn Prediction: Cleaned 50,000 synthetic records in Python and SQL, engineered behavioral features, trained classification models using Scikit-Learn, and reported cross-validation metrics.
+- Sales Analytics App: Built an interactive data visualization dashboard in Streamlit to share trends with non-technical stakeholders.
+
+Education
+B.S. in Data Science

@@ -1,0 +1,7 @@
+# Runtime dependencies pinned to the verified Python 3.12.10 environment.
+numpy==2.6.0
+pandas==3.1.2
+pypdf==7.4.2
+python-docx==1.2.0
+scikit-learn==1.10.0
+streamlit==1.69.0

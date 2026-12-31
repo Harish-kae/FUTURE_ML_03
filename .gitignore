@@ -1,0 +1,34 @@
+# Python environments
+.venv/
+venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local uploads, datasets, and generated outputs
+data/
+uploads/
+*_results.csv
+
+# Archives and temporary files
+*.zip
+*.tmp
+*.temp
+*.log
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
